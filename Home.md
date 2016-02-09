@@ -45,3 +45,21 @@ $email->setPackage(6);
 
 $client->sendMail($email); // Returns true if emails were corrected placed on mailing list queue.
 ```
+
+### SMTP
+#### getSmtpTags
+
+Get a list of smtp tags.
+
+```php
+$client = $this->get('arrogance_mailrelay.client');
+
+$optional = array(
+	'offset' => (integer) // Optional parameter to specify offset.
+	'count' => (integer) // Optional parameter to specify the number of records.
+	'id' => (integer) // Optional parameter to search by id.
+	'tag' => (string) // Optional parameter to search by tag.
+	'sortField' => (string) // Optional parameter to specify a search field.
+	'sortOrder' => (string) // Optional parameter to specify a sort order. Accepted values are ASC and DESC (default).
+);
+$response = $client->getSmtpTags($optional);
